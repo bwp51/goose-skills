@@ -1,0 +1,37 @@
+{
+  "company_name": "Flowcode",
+  "website": "https://www.flowcode.com",
+  "tagline": "The offline-to-online company",
+  "positioning": "Enterprise QR code and data platform trusted by 70% of Fortune 500 companies",
+  "brand_voice": {
+    "tone": "confident, data-driven, enterprise-grade yet approachable",
+    "avoid": ["gimmicky", "cheap", "basic", "simple QR generator", "free tool"],
+    "emphasize": ["data platform", "enterprise-grade", "first-party data", "offline-to-online", "connected experiences"],
+    "style_notes": [
+      "Lead with data and outcomes, not features",
+      "Position QR as a data channel, not a redirect tool",
+      "Reference Fortune 500 trust without being arrogant",
+      "Use 'connected experiences' over 'QR codes' when possible",
+      "Emphasize owned data and privacy-compliant first-party data collection"
+    ]
+  },
+  "key_metrics": {
+    "fortune_500_penetration": "70%",
+    "cpg_conversion_rate": "63%",
+    "total_scans_processed": "billions",
+    "enterprise_customers": "Fortune 1000 brands"
+  },
+  "value_propositions": [
+    "Turn every physical touchpoint into a measurable data channel",
+    "Own your first-party data from offline interactions",
+    "Enterprise-grade QR with premium design and analytics",
+    "Offline-to-online attribution that proves ROI"
+  ],
+  "verticals": ["CPG", "Retail", "Sports & Entertainment", "Media & Publishing", "Healthcare", "Financial Services"],
+  "social_proof_anchors": [
+    "70% of Fortune 500",
+    "Trusted by the world's largest brands",
+    "Billions of scans processed",
+    "63% conversion rates in CPG campaigns"
+  ]
+}

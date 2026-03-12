@@ -1,0 +1,41 @@
+{
+  "client_name": "flowcode",
+  "search_config_name": "cpg-brand-managers",
+  "icp_segment": "cpg-packaging",
+  "apollo_filters": {
+    "person_titles": [
+      "VP Marketing",
+      "Director of Marketing",
+      "Head of Digital",
+      "Director of Digital",
+      "VP Brand",
+      "Director of Consumer Engagement",
+      "Head of Packaging Innovation",
+      "VP E-Commerce",
+      "Director of Shopper Marketing",
+      "VP Digital Marketing",
+      "Director of Product Marketing",
+      "Head of Connected Packaging"
+    ],
+    "person_seniority": ["vp", "director", "c_suite"],
+    "person_locations": ["United States"],
+    "organization_num_employees_ranges": ["501,1000", "1001,5000", "5001,10000", "10001,100000"],
+    "q_organization_keyword_tags": [
+      "Consumer Goods",
+      "CPG",
+      "FMCG",
+      "Food & Beverage",
+      "Beauty",
+      "Health & Wellness",
+      "Consumer Products",
+      "Packaged Goods"
+    ]
+  },
+  "enrichment_filters": {
+    "exclude_titles_containing": ["intern", "assistant", "coordinator", "analyst"]
+  },
+  "apollo_list_name_prefix": "flowcode-cpg",
+  "create_apollo_list": true,
+  "mode": "standard",
+  "max_pages": 50
+}

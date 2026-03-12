@@ -1,0 +1,61 @@
+{
+  "competitors": [
+    {
+      "name": "Uniqode",
+      "url": "https://www.uniqode.com",
+      "slug": "uniqode",
+      "threat_level": "high",
+      "overlap": "Direct — enterprise QR + analytics, dynamic QR, API access",
+      "their_strengths": ["Analytics dashboard", "API-first approach", "White-label options"],
+      "our_advantages": ["Fortune 500 trust", "Design/branding quality", "Scan volume at scale", "First-party data platform"],
+      "typical_deal_context": "Enterprise brands evaluating QR platforms for connected packaging or in-store engagement"
+    },
+    {
+      "name": "QR Tiger",
+      "url": "https://www.qrtiger.com",
+      "slug": "qr-tiger",
+      "threat_level": "medium",
+      "overlap": "Enterprise QR generation with analytics, aggressive on pricing",
+      "their_strengths": ["Competitive pricing", "Feature breadth", "Global presence"],
+      "our_advantages": ["Enterprise credibility", "US market dominance", "Data platform depth", "Premium design"],
+      "typical_deal_context": "Mid-market to enterprise companies comparing QR platforms on price-to-feature ratio"
+    },
+    {
+      "name": "Bitly",
+      "url": "https://bitly.com",
+      "slug": "bitly",
+      "threat_level": "medium",
+      "overlap": "Link management converging with QR — existing customer base expanding into QR",
+      "their_strengths": ["Brand recognition", "Existing link-management customer base", "Simple UX"],
+      "our_advantages": ["QR-first vs bolt-on", "Enterprise QR design", "Deeper scan analytics", "Offline-to-online attribution"],
+      "typical_deal_context": "Companies already using Bitly for links considering their QR add-on vs a dedicated QR platform"
+    },
+    {
+      "name": "QRCodeChimp",
+      "url": "https://www.qrcodechimp.com",
+      "slug": "qrcodechimp",
+      "threat_level": "low",
+      "overlap": "Feature-rich QR generation at lower price point",
+      "their_strengths": ["Low price", "Wide template library", "Self-serve"],
+      "our_advantages": ["Enterprise scale", "Data platform", "Fortune 500 credibility", "Premium support"],
+      "typical_deal_context": "SMB-to-mid-market price-sensitive buyers; rarely competes at enterprise level"
+    },
+    {
+      "name": "Scanova",
+      "url": "https://scanova.io",
+      "slug": "scanova",
+      "threat_level": "low",
+      "overlap": "Mid-market QR with analytics",
+      "their_strengths": ["Reasonable pricing", "Good analytics for mid-market", "Bulk QR generation"],
+      "our_advantages": ["Enterprise tier", "Data platform depth", "Design quality", "Scale"],
+      "typical_deal_context": "Mid-market companies outgrowing basic QR tools"
+    }
+  ],
+  "competitive_themes": {
+    "primary_differentiator": "Flowcode is a data platform, not a QR generator",
+    "trust_anchor": "70% of Fortune 500 trust Flowcode",
+    "design_angle": "Premium QR aesthetics that brands actually want on their packaging",
+    "data_angle": "First-party data ownership from every scan — no third-party cookies needed",
+    "scale_angle": "Built for billions of scans, not thousands"
+  }
+}

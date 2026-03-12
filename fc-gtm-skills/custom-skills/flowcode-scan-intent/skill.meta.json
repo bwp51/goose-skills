@@ -1,0 +1,13 @@
+{
+  "name": "flowcode-scan-intent",
+  "version": "1.0.0",
+  "description": "QR scan data and related signals as buying intent for Flowcode prospecting",
+  "author": "Flowcode GTM",
+  "tags": ["signals", "flowcode", "qr-intent"],
+  "requires_env": [],
+  "optional_env": ["APIFY_API_TOKEN"],
+  "dependencies": {
+    "skills": ["apollo-lead-finder", "flowcode-hubspot-bridge"],
+    "optional_skills": ["job-posting-intent", "competitor-post-engagers", "linkedin-post-research"]
+  }
+}
