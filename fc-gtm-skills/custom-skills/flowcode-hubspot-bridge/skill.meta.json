@@ -1,0 +1,13 @@
+{
+  "name": "flowcode-hubspot-bridge",
+  "version": "1.0.0",
+  "description": "HubSpot CRM adapter replacing Supabase for Flowcode's goose-skills integration",
+  "author": "Flowcode GTM",
+  "tags": ["crm", "hubspot", "integration"],
+  "requires_env": ["HUBSPOT_API_KEY"],
+  "replaces": "crustdata-supabase (for Flowcode deployments)",
+  "dependencies": {
+    "skills": [],
+    "apis": ["HubSpot CRM API v3"]
+  }
+}

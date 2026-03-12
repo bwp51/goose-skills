@@ -1,0 +1,12 @@
+{
+  "name": "flowcode-vertical-outreach",
+  "version": "1.0.0",
+  "description": "Vertical-specific outreach playbook for Flowcode's target markets",
+  "author": "Flowcode GTM",
+  "tags": ["outreach", "flowcode", "vertical"],
+  "requires_env": ["APOLLO_API_KEY"],
+  "dependencies": {
+    "skills": ["apollo-lead-finder", "email-drafting", "lead-qualification"],
+    "optional_skills": ["flowcode-hubspot-bridge", "cold-email-outreach", "contact-cache"]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "client_name": "flowcode",
+  "search_config_name": "enterprise-digital-leaders",
+  "icp_segment": "enterprise-general",
+  "apollo_filters": {
+    "person_titles": [
+      "VP Marketing",
+      "VP Digital",
+      "Chief Marketing Officer",
+      "Chief Digital Officer",
+      "Director of Digital Transformation",
+      "VP Innovation",
+      "Director of Customer Experience",
+      "VP Growth",
+      "Head of Digital Strategy",
+      "VP Customer Engagement",
+      "Director of Marketing Technology",
+      "Head of Martech"
+    ],
+    "person_seniority": ["vp", "director", "c_suite"],
+    "person_locations": ["United States"],
+    "organization_num_employees_ranges": ["1001,5000", "5001,10000", "10001,100000"],
+    "q_organization_keyword_tags": [
+      "Fortune 500",
+      "Enterprise",
+      "Financial Services",
+      "Insurance",
+      "Healthcare",
+      "Pharmaceutical",
+      "Automotive",
+      "Manufacturing"
+    ]
+  },
+  "enrichment_filters": {
+    "exclude_titles_containing": ["intern", "assistant", "coordinator", "analyst", "specialist"]
+  },
+  "apollo_list_name_prefix": "flowcode-enterprise",
+  "create_apollo_list": true,
+  "mode": "standard",
+  "max_pages": 50
+}

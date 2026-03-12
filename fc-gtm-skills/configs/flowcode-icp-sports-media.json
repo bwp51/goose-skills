@@ -1,0 +1,42 @@
+{
+  "client_name": "flowcode",
+  "search_config_name": "sports-media-engagement",
+  "icp_segment": "sports-media-entertainment",
+  "apollo_filters": {
+    "person_titles": [
+      "VP Fan Engagement",
+      "Director of Digital Media",
+      "Head of Sponsorship",
+      "VP Partnerships",
+      "Director of Fan Experience",
+      "VP Digital Content",
+      "Director of Audience Development",
+      "Head of Digital Strategy",
+      "VP Marketing",
+      "Director of Revenue",
+      "VP Sponsorship Sales",
+      "Head of Brand Partnerships"
+    ],
+    "person_seniority": ["vp", "director", "c_suite"],
+    "person_locations": ["United States"],
+    "organization_num_employees_ranges": ["201,500", "501,1000", "1001,5000", "5001,10000", "10001,100000"],
+    "q_organization_keyword_tags": [
+      "Sports",
+      "Media",
+      "Entertainment",
+      "Broadcasting",
+      "Live Events",
+      "Sports Teams",
+      "Publishing",
+      "Streaming",
+      "Television"
+    ]
+  },
+  "enrichment_filters": {
+    "exclude_titles_containing": ["intern", "assistant", "coordinator", "analyst"]
+  },
+  "apollo_list_name_prefix": "flowcode-sports-media",
+  "create_apollo_list": true,
+  "mode": "standard",
+  "max_pages": 50
+}

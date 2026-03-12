@@ -1,0 +1,41 @@
+{
+  "client_name": "flowcode",
+  "search_config_name": "retail-omnichannel-leaders",
+  "icp_segment": "retail-in-store",
+  "apollo_filters": {
+    "person_titles": [
+      "VP Omnichannel",
+      "Director of Omnichannel",
+      "Head of In-Store Experience",
+      "VP Retail Innovation",
+      "Director of Digital Commerce",
+      "VP Customer Experience",
+      "Director of Retail Technology",
+      "Head of Digital Transformation",
+      "VP Store Operations",
+      "Director of Customer Engagement",
+      "VP Retail Marketing",
+      "Head of Connected Retail"
+    ],
+    "person_seniority": ["vp", "director", "c_suite"],
+    "person_locations": ["United States"],
+    "organization_num_employees_ranges": ["1001,5000", "5001,10000", "10001,100000"],
+    "q_organization_keyword_tags": [
+      "Retail",
+      "E-Commerce",
+      "Department Stores",
+      "Grocery",
+      "Apparel",
+      "Specialty Retail",
+      "Big Box Retail",
+      "Omnichannel"
+    ]
+  },
+  "enrichment_filters": {
+    "exclude_titles_containing": ["intern", "assistant", "coordinator", "analyst"]
+  },
+  "apollo_list_name_prefix": "flowcode-retail",
+  "create_apollo_list": true,
+  "mode": "standard",
+  "max_pages": 50
+}
